@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-24 15:33:25",
+ "run_at": "2026-12-24 16:03:21",
  "trade_date": "2026-12-24",
  "data_until": "12:00",
  "stocks_ok": 1943,
@@ -523,5 +523,5 @@
  },
  "baseline_days": 20,
  "volume_rules": "計算中",
- "snapshot_file": "snapshot/2026-12-24/snapshot_20261224_153325.parquet"
+ "snapshot_file": "snapshot/2026-12-24/snapshot_20261224_160321.parquet"
 }
