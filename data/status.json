@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-24 14:03:22",
+ "run_at": "2026-12-24 14:33:24",
  "trade_date": "2026-12-24",
  "data_until": "12:00",
  "stocks_ok": 1943,
@@ -509,19 +509,19 @@
  "new_alerts": {
   "紅": 0,
   "橙": 0,
-  "黃": 1
+  "黃": 0
  },
  "data_quality": {
   "compared": 1942,
-  "median": 0.73,
+  "median": 0.77,
   "p05": 0.0,
-  "p95": 6.22,
-  "over_2x": 417,
-  "under_0p5x": 758,
+  "p95": 6.61,
+  "over_2x": 448,
+  "under_0p5x": 744,
   "elapsed_min": 151,
   "note": "1分K加總 ÷（20日均量 × 已交易 151/330 分）；偏離 1 很遠代表 Yahoo 分鐘資料可信度低"
  },
  "baseline_days": 20,
  "volume_rules": "計算中",
- "snapshot_file": "snapshot/2026-12-24/snapshot_20261224_140322.parquet"
+ "snapshot_file": "snapshot/2026-12-24/snapshot_20261224_143324.parquet"
 }
