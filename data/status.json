@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-31 13:33:23",
+ "run_at": "2026-12-31 14:03:22",
  "trade_date": "2026-12-31",
  "data_until": "11:59",
  "stocks_ok": 1975,
@@ -507,9 +507,9 @@
   2250
  ],
  "new_alerts": {
-  "紅": 1,
-  "橙": 9,
-  "黃": 20
+  "紅": 0,
+  "橙": 0,
+  "黃": 0
  },
  "data_quality": {
   "compared": 1968,
@@ -523,5 +523,5 @@
  },
  "baseline_days": 20,
  "volume_rules": "計算中",
- "snapshot_file": "snapshot/2026-12-31/snapshot_20261231_133323.parquet"
+ "snapshot_file": "snapshot/2026-12-31/snapshot_20261231_140322.parquet"
 }
